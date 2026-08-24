@@ -1,110 +1,137 @@
-# Desafio Power BI - Relatório com Financial Sample
+📊 Projeto Power BI com Financial Sample
 
-Projeto desenvolvido para um desafio da formação Power BI Analyst da DIO.
+Projeto desenvolvido como atividade prática da formação Power BI Analyst da DIO, utilizando a base Financial Sample disponibilizada pela Microsoft.
 
-## Objetivo
+🎯 Objetivo
 
-Criar um relatório no Power BI Desktop utilizando a base **Financial Sample**, disponibilizada pela Microsoft, aplicando os recursos estudados durante o curso.
+Criar um relatório no Power BI utilizando gráficos, indicadores, segmentadores e recursos de navegação entre páginas.
 
-Neste projeto foram trabalhados:
+O projeto foi elaborado de forma simples, com foco na aplicação dos principais recursos estudados durante a formação.
 
-- gráficos;
-- cartões;
-- segmentadores;
-- navegação entre páginas;
-- indicadores/bookmarks;
-- organização básica do relatório.
-
-## Estrutura do relatório
-
-### Página 1 - Relatório de Vendas
+📈 Página 1 - Relatório de Vendas
 
 A primeira página apresenta:
 
-- Total de Vendas;
-- Total de Lucro;
-- Unidades Vendidas;
-- Vendas por Produto;
-- Vendas por País;
-- Segmentador por Ano;
-- Segmentador por Segmento;
-- navegação para a segunda página.
+Total de Vendas;
 
-### Página 2 - Análise de Lucro
+Total de Lucro;
+
+Unidades Vendidas;
+
+Vendas por Produto;
+
+Vendas por País;
+
+Segmentador por Ano;
+
+Segmentador por Segmento;
+
+Botões para alternar entre Vendas e Lucro;
+
+Navegação para a segunda página.
+
+🖼️ Visual da Página 1
+
+
+
+💰 Página 2 - Análise de Lucro
 
 A segunda página apresenta:
 
-- Lucro Total;
-- Lucro por Produto;
-- Lucro por Segmento;
-- Vendas por Mês;
-- Segmentador por País;
-- navegação para a primeira página.
+Lucro Total;
 
-## Medidas utilizadas
+Lucro por Produto;
 
-```DAX
+Lucro por Segmento;
+
+Vendas por Mês;
+
+Segmentador por País;
+
+Navegação para retornar à primeira página.
+
+🖼️ Visual da Página 2
+
+
+
+🧮 Medidas Utilizadas
+
 Total Sales = SUM(Financials[Sales])
 
 Total Profit = SUM(Financials[Profit])
 
 Total Units Sold = SUM(Financials[Units Sold])
-```
 
-## Arquivo do Power BI
+🗂️ Base de Dados
 
-O projeto está na pasta:
-
-`powerbi/`
-
-Arquivo para abrir no Power BI Desktop:
-
-`Desafio_Financial_Sample.pbip`
-
-Depois de abrir e atualizar os dados, o projeto também pode ser salvo como `.pbix` no próprio Power BI Desktop.
-
-## Base de dados
-
-Foi utilizada a Financial Sample da Microsoft.
-
-Fonte oficial:
-
-https://download.microsoft.com/download/1/4/E/14EDED28-6C58-4055-A65C-23B4DA81C4DE/Financial%20Sample.xlsx
+Foi utilizada a base Financial Sample.xlsx da Microsoft.
 
 Repositório de referência do desafio:
 
 https://github.com/julianazanelatto/power_bi_analyst
 
-## Power BI Service
+🛠️ Tecnologias Utilizadas
 
-Após finalizar o relatório, publicar no Power BI Service e inserir o link abaixo:
+Microsoft Power BI;
 
-**Link do relatório:**  
-`ADICIONAR LINK DO POWER BI SERVICE`
+Power Query;
 
-## Imagens
+DAX;
 
-Depois de abrir o relatório no Power BI Desktop, salvar uma captura de cada página na pasta `imagens`:
+Microsoft Excel;
 
-- `pagina-01-relatorio-vendas.png`
-- `pagina-02-analise-lucro.png`
+GitHub.
 
-## Tecnologias utilizadas
+📚 Recursos Praticados
 
-- Microsoft Power BI Desktop
-- Power Query
-- DAX
-- Microsoft Excel
-- GitHub
+Durante o desenvolvimento do projeto foram praticados:
 
-## Aprendizado
+Criação de gráficos;
 
-O projeto permitiu praticar a criação de relatórios no Power BI, a escolha de visuais, o uso de filtros e segmentadores e a navegação entre páginas.
+Utilização de cartões;
 
-Também foi possível entender melhor como organizar um projeto e disponibilizá-lo no GitHub.
+Segmentadores de dados;
 
-## Autor
+Indicadores;
 
-**Viviane Rambor**
+Botões;
 
-Projeto desenvolvido como atividade prática da formação Power BI Analyst - DIO.
+Navegação entre páginas;
+
+Organização de informações em um relatório;
+
+Publicação de projeto no GitHub.
+
+💡 Aprendizado
+
+Com este projeto foi possível praticar a construção de relatórios com diferentes tipos de visuais, filtros e segmentadores.
+
+Também foi possível compreender melhor a organização de um projeto de Power BI para apresentação e publicação no GitHub.
+
+🚀 Power BI Service
+
+O desafio também prevê a publicação do relatório no Power BI Service.
+
+Link do relatório publicado:
+
+ADICIONAR LINK DO POWER BI SERVICE
+
+🔗 Referências
+
+Microsoft Financial Sample;
+
+Formação Power BI Analyst - DIO;
+
+Repositório de referência do desafio.
+
+👩‍💻 Autora
+
+Viviane Rambor
+
+Projeto desenvolvido para a formação Power BI Analyst - DIO.
+
+📌 Considerações Finais
+
+Este projeto foi desenvolvido com finalidade educacional, aplicando os principais conhecimentos estudados durante a formação.
+
+As imagens apresentadas representam o layout visual utilizado para demonstrar a estrutura do relatório.
