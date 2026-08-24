@@ -1,66 +1,71 @@
-Desafio Power BI - Relatório com Financial Sample
+# Desafio Power BI - Relatório com Financial Sample
 
-Projeto desenvolvido como atividade prática da formação Power BI Analyst da DIO, utilizando a base Financial Sample disponibilizada pela Microsoft.
+Projeto desenvolvido para um desafio da formação Power BI Analyst da DIO.
 
-Objetivo
+## Objetivo
 
-O objetivo deste projeto foi criar um relatório no Power BI com duas páginas, utilizando gráficos, cartões, segmentadores, navegação entre páginas e indicadores.
+Criar um relatório no Power BI Desktop utilizando a base **Financial Sample**, disponibilizada pela Microsoft, aplicando os recursos estudados durante o curso.
 
-Página 1 - Relatório de Vendas
+Neste projeto foram trabalhados:
+
+- gráficos;
+- cartões;
+- segmentadores;
+- navegação entre páginas;
+- indicadores/bookmarks;
+- organização básica do relatório.
+
+## Estrutura do relatório
+
+### Página 1 - Relatório de Vendas
 
 A primeira página apresenta:
 
-Total de Vendas;
+- Total de Vendas;
+- Total de Lucro;
+- Unidades Vendidas;
+- Vendas por Produto;
+- Vendas por País;
+- Segmentador por Ano;
+- Segmentador por Segmento;
+- navegação para a segunda página.
 
-Total de Lucro;
-
-Unidades Vendidas;
-
-Vendas por Produto;
-
-Vendas por País;
-
-Segmentador por Ano;
-
-Segmentador por Segmento;
-
-botões para alternar entre Vendas e Lucro.
-
-Prévia visual da Página 1
-
-
-
-Página 2 - Análise de Lucro
+### Página 2 - Análise de Lucro
 
 A segunda página apresenta:
 
-Lucro Total;
+- Lucro Total;
+- Lucro por Produto;
+- Lucro por Segmento;
+- Vendas por Mês;
+- Segmentador por País;
+- navegação para a primeira página.
 
-Lucro por Produto;
+## Medidas utilizadas
 
-Lucro por Segmento;
-
-Vendas por Mês;
-
-Segmentador por País;
-
-navegação para retornar à primeira página.
-
-Prévia visual da Página 2
-
-
-
-Medidas utilizadas
-
+```DAX
 Total Sales = SUM(Financials[Sales])
 
 Total Profit = SUM(Financials[Profit])
 
 Total Units Sold = SUM(Financials[Units Sold])
+```
 
-Base de dados
+## Arquivo do Power BI
 
-Foi utilizada a base Financial Sample.xlsx da Microsoft.
+O projeto está na pasta:
+
+`powerbi/`
+
+Arquivo para abrir no Power BI Desktop:
+
+`Desafio_Financial_Sample.pbip`
+
+Depois de abrir e atualizar os dados, o projeto também pode ser salvo como `.pbix` no próprio Power BI Desktop.
+
+## Base de dados
+
+Foi utilizada a Financial Sample da Microsoft.
 
 Fonte oficial:
 
@@ -70,36 +75,36 @@ Repositório de referência do desafio:
 
 https://github.com/julianazanelatto/power_bi_analyst
 
-Tecnologias utilizadas
+## Power BI Service
 
-Microsoft Power BI Desktop;
+Após finalizar o relatório, publicar no Power BI Service e inserir o link abaixo:
 
-Power Query;
+**Link do relatório:**  
+`ADICIONAR LINK DO POWER BI SERVICE`
 
-DAX;
+## Imagens
 
-Microsoft Excel;
+Depois de abrir o relatório no Power BI Desktop, salvar uma captura de cada página na pasta `imagens`:
 
-GitHub.
+- `pagina-01-relatorio-vendas.png`
+- `pagina-02-analise-lucro.png`
 
-Power BI Service
+## Tecnologias utilizadas
 
-O desafio também prevê a publicação no Power BI Service.
+- Microsoft Power BI Desktop
+- Power Query
+- DAX
+- Microsoft Excel
+- GitHub
 
-Link do relatório publicado:
+## Aprendizado
 
-ADICIONAR LINK DO POWER BI SERVICE
+O projeto permitiu praticar a criação de relatórios no Power BI, a escolha de visuais, o uso de filtros e segmentadores e a navegação entre páginas.
 
-Conclusão
+Também foi possível entender melhor como organizar um projeto e disponibilizá-lo no GitHub.
 
-O projeto possibilitou praticar a criação de relatórios com diferentes visuais, filtros e recursos de navegação, além da organização dos arquivos para publicação no GitHub.
+## Autor
 
-Desenvolvido por: Viviane Rambor
+**Viviane Rambor**
 
-Observação: as imagens apresentadas neste repositório são prévias visuais do layout planejado para o relatório.
-
-Autora
-
-Viviane Rambor
-
-Projeto desenvolvido como atividade prática da formação Power BI Analyst da DIO.
+Projeto desenvolvido como atividade prática da formação Power BI Analyst - DIO.
